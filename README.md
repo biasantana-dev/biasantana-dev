@@ -24,7 +24,6 @@ Estudante de **Análise e Desenvolvimento de Sistemas** em São Paulo, em busca 
 ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css&logoColor=00F0FF)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=00F0FF)
 ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=00F0FF)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=00F0FF)
 ![Azure](https://img.shields.io/badge/Azure-0D1117?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjBGRiI%2BPHBhdGggZD0iTTEzLjA1IDQuMjRMNi41NiAxOC4wNUwyIDE4bDUuMDktOC43Nmw1Ljk2LTVtLjcgMS4wOUwyMiAxOS43Nkg2Ljc0bDkuMy0xLjY2bC00Ljg3LTUuNzlsMi41OC02Ljk4WiIvPjwvc3ZnPg%3D%3D)
 
 ---
