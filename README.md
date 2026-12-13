@@ -43,9 +43,3 @@ Estudante de **Análise e Desenvolvimento de Sistemas** em São Paulo, em busca 
 </div>
 
 ---
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/biasantana-dev/biasantana-dev/output/github-snake-dark.svg" alt="Animação de contribuições" />
-</div>
-
----
