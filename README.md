@@ -31,14 +31,9 @@ Estudante de **Análise e Desenvolvimento de Sistemas** em São Paulo, em busca 
 ### `// github stats & linguagens`
 
 <div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=biasantana-dev&show_icons=true&include_all_commits=true&bg_color=0D1117&border_color=1E293B&title_color=00F0FF&icon_color=00F0FF&text_color=CBD5E1&ring_color=00F0FF&locale=pt-br" alt="GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=biasantana-dev&show_icons=true&include_all_commits=true&bg_color=0D1117&border_color=1E293B&title_color=00F0FF&icon_color=00F0FF&text_color=CBD5E1&ring_color=00F0FF&locale=pt-br" alt="GitHub Stats" />  
 
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=biasantana-dev&theme=github_dark&bg_color=0D1117&border_color=1E293B&title_color=00F0FF&text_color=CBD5E1&icon_color=00F0FF" alt="Resumo de Estatísticas" />
-  
-</div>
-
-<div align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=biasantana-dev&layout=compact&bg_color=0D1117&border_color=1E293B&title_color=00F0FF&text_color=CBD5E1&locale=pt-br" alt="Linguagens mais usadas" />
+   <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=biasantana-dev&layout=compact&bg_color=0D1117&border_color=1E293B&title_color=00F0FF&text_color=CBD5E1&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
 ---
